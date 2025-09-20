@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Dog</title>
+</head>
+
+<body>
+    <h1>Edit Dog</h1>
+    <form action="/dogs/<%= dog._id %>?_method=PUT" method="POST">
+        <label>Name:</label>
+        <input type="text" name="name" value="<%= dog.name %>" required><br>
+
+        <label>Breed:</label>
+        <input type="text" name="breed" value="<%= dog.breed %>" required><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" value="<%= dog.age %>" required><br>
+
+        <label>Vaccinated:</label>
+        <input type="checkbox" name="isVaccinated" <%=dog.isVaccinated ? "checked" : "" %>><br>
+
+        <button type="submit">Update Dog</button>
+    </form>
+    <a href="/dogs/<%= dog._id %>">Cancel</a>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add New Dog</title>
+</head>
+
+<body>
+    <h1>Add New Dog</h1>
+    <form action="/dogs" method="POST">
+        <label>name:</label>
+        <input type="text" name="name" required><br>
+        <label>Breed:</label>
+        <input type="text" name="breed" required><br>
+        <label>Age:</label>
+        <input type="number" name="age" required><br>
+        <label>Vaccinated:</label>
+        <input type="checkbox" name="isVaccinated"><br>
+        <button type="submit">Add Dog</button>
+    </form>
+    <a href="/dogs">Back</a>
+</body>
+</html>
